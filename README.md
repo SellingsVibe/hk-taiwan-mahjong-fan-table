@@ -3,7 +3,8 @@
 本公開參考庫整理香港流行之 **17 張港式台灣麻雀（港式台牌／台灣牌）** 官方現行番數標準、官方換牌玩法、拉賬與踢半公式及常見爭議牌例，完整互動查閱、例牌圖解、免費自動計番與開枱記分請前往主站：
 
 - **完整港式台牌番數表（約 190 款牌型即時搜尋）**：[https://hktwmjtgt.com/](https://hktwmjtgt.com/)
-- **港式台牌新手 5 課系統入門教學（零基礎 17 張結構、換牌、計番與爭議）**：[https://hktwmjtgt.com/guide](https://hktwmjtgt.com/guide)
+- **港式台牌新手 6 課系統入門教學（擲位入座、17 張結構、換牌、計番 5 步與結算）**：[https://hktwmjtgt.com/guide](https://hktwmjtgt.com/guide)
+- **開枱準備：抽風擲位入座、築牆 18 棟與開門互動模擬**：[https://hktwmjtgt.com/guide/table-setup](https://hktwmjtgt.com/guide/table-setup)
 - **港式台牌官方換牌玩法與四家互動模擬圖解**：[https://hktwmjtgt.com/guide/official-rules](https://hktwmjtgt.com/guide/official-rules)（[完整換牌規則文字版](./docs/official-swap-rules.md)）
 - **高清番表一圖流與 4 頁 A4 可列印官方手冊 PDF**：[https://hktwmjtgt.com/printable-chart](https://hktwmjtgt.com/printable-chart)（[直接下載最新 A4 手冊 PDF](https://hktwmjtgt.com/printable-chart/handbook.pdf)）
 - **免費港式台牌計番器**：[https://hktwmjtgt.com/calc](https://hktwmjtgt.com/calc)
@@ -61,7 +62,8 @@
 
 ## 官方玩法、拉賬踢半與專題文件
 
-- [港式台牌新手 5 課系統學習中心（17 張結構・官方換牌・常見牌型・拉賬踢半・爭議牌例）](https://hktwmjtgt.com/guide)
+- [港式台牌新手 6 課系統學習中心（擲位入座・17 張結構・官方換牌・計番 5 步・拉賬結算・爭議牌例）](https://hktwmjtgt.com/guide)
+- [開枱準備：抽風擲位入座、築牆 18 棟與行牌順序](https://hktwmjtgt.com/guide/table-setup)
 - [港式台牌官方換牌參考玩法（每局換牌、擲骰張數與取牌方向）](./docs/official-swap-rules.md)（互動模擬圖解：[官方玩法專頁](https://hktwmjtgt.com/guide/official-rules)）
 - [拉賬 1.5 倍續拉、反勝踢半與連莊公式整理](./docs/la-and-kick-half.md)（線上互動試算：[拉賬計算機](https://hktwmjtgt.com/tools/la-calculator)）
 - [港式台牌常見爭議牌例對照](./docs/controversial-cases.md)（互動解析：[爭議牌例館](https://hktwmjtgt.com/cases)）
