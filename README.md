@@ -1,8 +1,9 @@
 # 港式台牌番數表（2026 官方現行 17 張標準）
 
-本公開參考庫整理香港流行之 **17 張港式台灣麻雀（港式台牌／台灣牌）** 官方現行番數標準、拉賬與踢半公式及常見爭議牌例，完整互動查閱、例牌圖解、免費自動計番與開枱記分請前往主站：
+本公開參考庫整理香港流行之 **17 張港式台灣麻雀（港式台牌／台灣牌）** 官方現行番數標準、官方換牌玩法、拉賬與踢半公式及常見爭議牌例，完整互動查閱、例牌圖解、免費自動計番與開枱記分請前往主站：
 
 - **完整港式台牌番數表（約 190 款牌型即時搜尋）**：[https://hktwmjtgt.com/](https://hktwmjtgt.com/)
+- **港式台牌官方換牌玩法與四家互動模擬圖解**：[https://hktwmjtgt.com/guide/official-rules](https://hktwmjtgt.com/guide/official-rules)（[完整換牌規則文字版](./docs/official-swap-rules.md)）
 - **高清番表一圖流與 4 頁 A4 可列印官方手冊 PDF**：[https://hktwmjtgt.com/printable-chart](https://hktwmjtgt.com/printable-chart)（[直接下載最新 A4 手冊 PDF](https://hktwmjtgt.com/printable-chart/handbook.pdf)）
 - **免費港式台牌計番器**：[https://hktwmjtgt.com/calc](https://hktwmjtgt.com/calc)
 - **拉賬與反勝踢半計算機**：[https://hktwmjtgt.com/tools/la-calculator](https://hktwmjtgt.com/tools/la-calculator)
@@ -16,6 +17,7 @@
 | 項目 | 港式台牌（現行標準） | 香港廣東麻雀 | 台灣 16 張麻將（台數制） |
 | :--- | :--- | :--- | :--- |
 | 胡牌總張數 | **17 張**（16 張手牌加 1 張食胡） | 14 張（13 加 1） | 17 張（16 加 1） |
+| 開局換牌機制 | **每局換牌 1–2 次**（16 張補花後換牌，蛇骰圍骰加換 1 次，[詳見官方玩法](./docs/official-swap-rules.md)） | 無換牌 | 一般無換牌 |
 | 番數計算方式 | **加法累計**（各牌型番數相加，再加底與莊番） | 翻倍級數（滿胡／爆棚制） | 加法計台（底加台） |
 | 連勝結算機制 | **1.5 倍續拉＋反勝踢半** | 逐局清結 | 莊家連莊 `2n+1` |
 | 大牌標準 | **40 番或以上**（30–39 番為「差一點」） | 視房規（常見 8–10 番起） | 視牌型台數 |
@@ -56,12 +58,13 @@
 
 ---
 
-## 拉賬、反勝踢半與專題文件
+## 官方玩法、拉賬踢半與專題文件
 
+- [港式台牌官方換牌參考玩法（每局換牌、擲骰張數與取牌方向）](./docs/official-swap-rules.md)（互動模擬圖解：[官方玩法專頁](https://hktwmjtgt.com/guide/official-rules)）
 - [拉賬 1.5 倍續拉、反勝踢半與連莊公式整理](./docs/la-and-kick-half.md)（線上互動試算：[拉賬計算機](https://hktwmjtgt.com/tools/la-calculator)）
 - [港式台牌常見爭議牌例對照](./docs/controversial-cases.md)（互動解析：[爭議牌例館](https://hktwmjtgt.com/cases)）
 - [計番與拉賬完整指南](https://hktwmjtgt.com/guide/scoring-and-pull-rules)
-- [港式台牌 vs 香港麻雀 vs 台灣 16 張規則分別](https://hktwmjtgt.com/guide/hk-vs-tw-mahjong)
+- [港式台牌與香港麻雀及台灣 16 張規則分別](https://hktwmjtgt.com/guide/hk-vs-tw-mahjong)
 
 ---
 
